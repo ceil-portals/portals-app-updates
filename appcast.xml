@@ -1,0 +1,20 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>PortalsApp</title>
+        <item>
+            <title>1.1</title>
+            <pubDate>Fri, 18 Dec 2026 21:04:43 +0100</pubDate>
+            <sparkle:version>408</sparkle:version>
+            <sparkle:shortVersionString>1.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[PortalsApp now updates itself.
+
+- It looks for a new version once a day and asks before it installs anything.
+- You can check by hand: Account, then Settings, then "Check for updates", or "Check for Updates…" in the app menu.
+- A copy opened straight from the disk image or from Downloads cannot update itself. Move PortalsApp to the Applications folder first.
+]]></description>
+            <enclosure url="https://github.com/ceil-portals/portals-app-updates/releases/download/files/PortalsApp-408.zip" length="7121702" type="application/octet-stream" sparkle:edSignature="zfFD72htDj9qBn74b8ugVUffBqz8OGZB5pBbTZVyzIPzLgIXJbGS8LHpHa89PtEBNOCNZrXHE5pJBTExLrA+AA=="/>
+        </item>
+    </channel>
+</rss>
