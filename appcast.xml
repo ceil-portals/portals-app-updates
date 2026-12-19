@@ -3,6 +3,19 @@
     <channel>
         <title>PortalsApp</title>
         <item>
+            <title>1.1.1</title>
+            <pubDate>Sat, 19 Dec 2026 02:51:02 +0100</pubDate>
+            <sparkle:version>412</sparkle:version>
+            <sparkle:shortVersionString>1.1.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[Nothing changes in the app with this version. It is the first one delivered through PortalsApp's own updater.
+]]></description>
+            <enclosure url="https://github.com/ceil-portals/portals-app-updates/releases/download/files/PortalsApp-412.zip" length="7121707" type="application/octet-stream" sparkle:edSignature="yDiitRKwL0NjAaKg6leoCK+QUke9GLVndMCaX3yN27lZ/G0/iyQZ2y7d8FyjSiM31jUPt4HAnBMp6FB6lzmyCg=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/ceil-portals/portals-app-updates/releases/download/files/PortalsApp412-408.delta" sparkle:deltaFrom="408" length="14822" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976528" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="bRJibucGQVECjLgIDQV76fYKLSNFNvr/a1AdYgSphSoNfdzAkmIarDrjH8jcG/vrKr8zjJs95+ZUaaidsB7FDg=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.1</title>
             <pubDate>Fri, 18 Dec 2026 21:04:43 +0100</pubDate>
             <sparkle:version>408</sparkle:version>
